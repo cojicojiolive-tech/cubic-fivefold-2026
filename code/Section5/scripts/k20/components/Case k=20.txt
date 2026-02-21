@@ -1,0 +1,13 @@
+yasutaka@shibatanoMac-Studio components % M2 components.m2
+Macaulay2, version 1.25.06
+Type "help" to see useful commands
++---------------------------------------------------------+
+|                      2      2     2     2      2      2 |
+|ideal (x6, x5, x4, 4x1  - 2x2  + x3 , 4x0  + 6x2  + 3x3 )|
++---------------------------------------------------------+
+|ideal (x4, x3, x2, x1, x0)                               |
++---------------------------------------------------------+
+codim=5, degree=4, ideal=ideal(x6,x5,x4,4*x1^2-2*x2^2+x3^2,4*x0^2+6*x2^2+3*x3^2)
+codim=5, degree=1, ideal=ideal(x4,x3,x2,x1,x0)
+
+i1 : 
